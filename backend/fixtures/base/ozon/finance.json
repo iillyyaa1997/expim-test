@@ -1,0 +1,33 @@
+{
+  "_comment": "Имитация ответа Ozon Seller API, финансовые операции (поля по образцу /v3/finance/transaction/list, формат упрощён). Суммы со знаком: минус — удержание с продавца",
+  "result": {
+    "operations": [
+      {
+        "operation_id": 88450011,
+        "operation_type": "OperationAgentDeliveredToCustomer",
+        "operation_type_name": "Доставка покупателю",
+        "operation_date": "2026-12-05 00:00:00",
+        "accruals_for_sale": 3000,
+        "sale_commission": -300,
+        "amount": 2600,
+        "posting": {"posting_number": "0145223101-0001-1", "delivery_schema": "FBO"},
+        "items": [{"name": "Товар А", "sku": 1452231}],
+        "services": [{"name": "MarketplaceServiceItemDirectFlowLogistic", "price": -100}]
+      },
+      {
+        "operation_id": 88450027,
+        "operation_type": "OperationAgentDeliveredToCustomer",
+        "operation_type_name": "Доставка покупателю",
+        "operation_date": "2026-12-07 00:00:00",
+        "accruals_for_sale": 2400,
+        "sale_commission": -240,
+        "amount": 2040,
+        "posting": {"posting_number": "0145223102-0001-1", "delivery_schema": "FBO"},
+        "items": [{"name": "Товар Б", "sku": 1452299}],
+        "services": [{"name": "MarketplaceServiceItemDirectFlowLogistic", "price": -120}]
+      }
+    ],
+    "page_count": 1,
+    "row_count": 2
+  }
+}

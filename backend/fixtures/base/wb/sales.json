@@ -1,0 +1,17 @@
+{
+  "_comment": "Имитация ответа WB Statistics API, продажи (поля по образцу /api/v1/supplier/sales, формат упрощён). Одна строка — одна штука, saleID на S — продажа",
+  "rows": [
+    {
+      "date": "2026-12-06T13:40:00",
+      "lastChangeDate": "2026-12-06T13:45:00",
+      "supplierArticle": "A-001",
+      "nmId": 2231457,
+      "barcode": "4600000000017",
+      "totalPrice": 1500,
+      "priceWithDisc": 1500,
+      "forPay": 1200,
+      "saleID": "S9876543210",
+      "srid": "8f2c1e7a0b3d4c5e9a1b-0001"
+    }
+  ]
+}

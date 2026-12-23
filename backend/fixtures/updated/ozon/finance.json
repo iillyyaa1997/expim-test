@@ -1,0 +1,84 @@
+{
+  "_comment": "Ozon прислал финансовые операции повторно: комиссия по операции 88450011 пересчитана задним числом (300 → 345), добавлена операция по возврату",
+  "result": {
+    "operations": [
+      {
+        "operation_id": 88450011,
+        "operation_type": "OperationAgentDeliveredToCustomer",
+        "operation_type_name": "Доставка покупателю",
+        "operation_date": "2026-12-05 00:00:00",
+        "accruals_for_sale": 3000,
+        "sale_commission": -345,
+        "amount": 2555,
+        "posting": {
+          "posting_number": "0145223101-0001-1",
+          "delivery_schema": "FBO"
+        },
+        "items": [
+          {
+            "name": "Товар А",
+            "sku": 1452231
+          }
+        ],
+        "services": [
+          {
+            "name": "MarketplaceServiceItemDirectFlowLogistic",
+            "price": -100
+          }
+        ]
+      },
+      {
+        "operation_id": 88450027,
+        "operation_type": "OperationAgentDeliveredToCustomer",
+        "operation_type_name": "Доставка покупателю",
+        "operation_date": "2026-12-07 00:00:00",
+        "accruals_for_sale": 2400,
+        "sale_commission": -240,
+        "amount": 2040,
+        "posting": {
+          "posting_number": "0145223102-0001-1",
+          "delivery_schema": "FBO"
+        },
+        "items": [
+          {
+            "name": "Товар Б",
+            "sku": 1452299
+          }
+        ],
+        "services": [
+          {
+            "name": "MarketplaceServiceItemDirectFlowLogistic",
+            "price": -120
+          }
+        ]
+      },
+      {
+        "operation_id": 88450099,
+        "operation_type": "ClientReturnAgentOperation",
+        "operation_type_name": "Получение возврата от покупателя",
+        "operation_date": "2026-12-09 00:00:00",
+        "accruals_for_sale": -1500,
+        "sale_commission": 150,
+        "amount": -1430,
+        "posting": {
+          "posting_number": "0145223101-0001-1",
+          "delivery_schema": "FBO"
+        },
+        "items": [
+          {
+            "name": "Товар А",
+            "sku": 1452231
+          }
+        ],
+        "services": [
+          {
+            "name": "MarketplaceServiceItemReturnFlowLogistic",
+            "price": -80
+          }
+        ]
+      }
+    ],
+    "page_count": 1,
+    "row_count": 3
+  }
+}

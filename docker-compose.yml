@@ -1,0 +1,22 @@
+name: expim-test
+
+services:
+  app:
+    build:
+      context: .
+      target: app
+    image: expim-test-app
+    ports:
+      - "8000:8000"
+    volumes:
+      - expim-data:/data
+
+  tests:
+    build:
+      context: .
+      target: tests
+    image: expim-test-tests
+    profiles: ["test"]
+
+volumes:
+  expim-data:

@@ -1,0 +1,18 @@
+{
+  "_comment": "Имитация отчёта реализации WB (поля по образцу reportDetailByPeriod, формат упрощён): комиссия и логистика по продаже",
+  "rows": [
+    {
+      "rrd_id": 5501001,
+      "srid": "8f2c1e7a0b3d4c5e9a1b-0001",
+      "doc_type_name": "Продажа",
+      "nm_id": 2231457,
+      "sa_name": "A-001",
+      "quantity": 1,
+      "retail_price_withdisc_rub": 1500,
+      "ppvz_sales_commission": 150,
+      "delivery_rub": 50,
+      "rr_dt": "2026-12-06",
+      "sale_dt": "2026-12-06T13:40:00"
+    }
+  ]
+}

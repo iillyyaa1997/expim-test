@@ -1,0 +1,3 @@
+pytest>=9,<10
+# starlette.testclient с версии 1.x использует httpx2 (github.com/pydantic/httpx2) вместо httpx
+httpx2>=2.18,<3

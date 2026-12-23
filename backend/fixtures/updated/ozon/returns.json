@@ -1,0 +1,13 @@
+{
+  "_comment": "Имитация ответа Ozon Seller API, возвраты FBO (поля по образцу списка возвратов, формат упрощён)",
+  "returns": [
+    {
+      "id": 7700123,
+      "posting_number": "0145223101-0001-1",
+      "sku": 1452231,
+      "quantity": 1,
+      "returned_to_seller_date_time": "2026-12-09T10:00:00Z",
+      "return_reason_name": "Не подошёл размер"
+    }
+  ]
+}

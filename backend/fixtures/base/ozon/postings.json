@@ -1,0 +1,23 @@
+{
+  "_comment": "Имитация ответа Ozon Seller API, список отправлений FBO (поля по образцу /v2/posting/fbo/list, формат упрощён)",
+  "result": [
+    {
+      "posting_number": "0145223101-0001-1",
+      "order_number": "0145223101-0001",
+      "status": "delivered",
+      "in_process_at": "2026-12-05T09:14:00Z",
+      "products": [
+        {"sku": 1452231, "offer_id": "A-001", "name": "Товар А", "quantity": 2, "price": "1500.0000", "currency_code": "RUB"}
+      ]
+    },
+    {
+      "posting_number": "0145223102-0001-1",
+      "order_number": "0145223102-0001",
+      "status": "delivered",
+      "in_process_at": "2026-12-07T11:02:00Z",
+      "products": [
+        {"sku": 1452299, "offer_id": "B-002", "name": "Товар Б", "quantity": 2, "price": "1200.0000", "currency_code": "RUB"}
+      ]
+    }
+  ]
+}

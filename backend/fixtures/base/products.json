@@ -1,0 +1,21 @@
+{
+  "_comment": "Справочник товаров компании и их карточки на площадках: у одного товара на Ozon и WB свои идентификаторы",
+  "products": [
+    {
+      "sku": "A",
+      "name": "Товар А",
+      "listings": {
+        "ozon": {"sku": 1452231, "offer_id": "A-001"},
+        "wb": {"nmId": 2231457, "supplierArticle": "A-001"}
+      }
+    },
+    {
+      "sku": "B",
+      "name": "Товар Б",
+      "listings": {
+        "ozon": {"sku": 1452299, "offer_id": "B-002"},
+        "wb": {"nmId": 2231499, "supplierArticle": "B-002"}
+      }
+    }
+  ]
+}
